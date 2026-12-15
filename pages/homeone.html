@@ -18,33 +18,33 @@
 				<div class="col-sm-12 col-md-12" style="padding-right: 8px;">
 					<ul class="list-group" style="display: inline-flex;padding-left: 21px;">
 					
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Blockchain height, total amount of blocks starting from zero."><i class="fa fa-list-ol" style="color: #ffc800;display:none;"></i> Height: <span id="networkHeight"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Blockchain height, total amount of blocks starting from zero."><i class="fa fa-list-ol" style="color: #c9a44c;display:none;"></i> Height: <span id="networkHeight"></span></li>
 				
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="The number of transactions in the network (excluding coinbase, i.e. reward for mined blocks)."><i class="fa fa fa-exchange" style="color: #ffc800;display:none;"></i> Transactions: <span id="networkTransactions"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="The number of transactions in the network (excluding coinbase, i.e. reward for mined blocks)."><i class="fa fa fa-exchange" style="color: #c9a44c;display:none;"></i> Transactions: <span id="networkTransactions"></span></li>
 						
 			
 						
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Current Base Reward (for last mined block)."><i class="fa fa-cube" style="color: #ffc800;display:none;"></i> Reward: <span id="currentReward"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Current Base Reward (for last mined block)."><i class="fa fa-cube" style="color: #c9a44c;display:none;"></i> Reward: <span id="currentReward"></span></li>
 						
 						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Amount of XFG mined & circulating thus far."><i class="fa fa-diamond" style="color:#82dffe"></i> Supply: <span id="totalCoins"></span></li>
 						
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="bottom" data-original-title="Percent of mined XFG in circulation related to total supply of 8 Million ."><i class="fa fa-hourglass-half" aria-hidden="true" style="color: #ffc800;display:none;"></i> Emission: <span id="emissionPercent"></span> %</li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="bottom" data-original-title="Percent of mined XFG in circulation related to total supply of 8 Million ."><i class="fa fa-hourglass-half" aria-hidden="true" style="color: #c9a44c;display:none;"></i> Emission: <span id="emissionPercent"></span> %</li>
 						
 					</ul>
 				</div>
 				<div class="col-sm-6 col-md-6" style="padding-left: 15px;padding-right: 8px; display: none;">
 					<ul class="list-group">
 					
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Difficulty for next block. Ratio of which, at the current hashing speed, blocks will be mined at 8 minute intervals."><i class="fa fa-unlock-alt"style="color: #ffc800;"></i> Difficulty: <span id="networkDifficulty"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Difficulty for next block. Ratio of which, at the current hashing speed, blocks will be mined at 8 minute intervals."><i class="fa fa-unlock-alt"style="color: #c9a44c;"></i> Difficulty: <span id="networkDifficulty"></span></li>
 				
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Average difficulty by last 30 blocks."><i class="fa fa-lock"style="color: #ffc800;"></i> Avg Difficulty: <span id="avgDifficulty"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Average difficulty by last 30 blocks."><i class="fa fa-lock"style="color: #c9a44c;"></i> Avg Difficulty: <span id="avgDifficulty"></span></li>
 					
 					
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Current estimated network hash rate. Calculated by current difficulty."><i class="fa fa-tachometer"style="color: #ffc800;"></i> Hash Rate: <span id="networkHashrate"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Current estimated network hash rate. Calculated by current difficulty."><i class="fa fa-tachometer"style="color: #c9a44c;"></i> Hash Rate: <span id="networkHashrate"></span></li>
 						
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Average estimated network hash rate. Calculated by average difficulty."><i class="fa fa-clock-o"style="color: #ffc800;"></i> Avg Hash Rate: <span id="avgHashrate"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="top" data-original-title="Average estimated network hash rate. Calculated by average difficulty."><i class="fa fa-clock-o"style="color: #c9a44c;"></i> Avg Hash Rate: <span id="avgHashrate"></span></li>
 
-						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="bottom" data-original-title="Estimated block solve time at estimated network speed and current difficulty."><i class="fa fa-circle-o-notch" aria-hidden="true"style="color: #ffc800;"></i> Solve time: <span id="blockSolveTime"></span></li>
+						<li class="list-group-item d-flex justify-content-between align-items-center" data-toggle="tooltip" data-placement="bottom" data-original-title="Estimated block solve time at estimated network speed and current difficulty."><i class="fa fa-circle-o-notch" aria-hidden="true"style="color: #c9a44c;"></i> Solve time: <span id="blockSolveTime"></span></li>
 					
 					</ul>
 				</div>
@@ -129,7 +129,7 @@
 		  </div>
 		</div>
 
-		<div style="font-family:Lato;" class="table-responsive">
+		<div style="font-family:var(--font-sans);" class="table-responsive">
 			<table class="table table-hover" id="mem_pool_table">
 				<thead>
 				<tr>
@@ -164,7 +164,7 @@
 		</div>
 	</div>
 
-	<div style="font-family:Lato;"class="table-responsive">
+	<div style="font-family:var(--font-sans);"class="table-responsive">
 		<table class="table table-hover">
 			<thead>
 			<tr>
@@ -570,13 +570,13 @@ function displayDiffChart() {
                                 yAxisID: "Transactions",
 				label: "Transactions",
 				type: "bar",
-                                backgroundColor: "#b0e9ff4d",
-                                borderColor: "#00bfff",
+                                backgroundColor: "#7fadcc33",
+                                borderColor: "#7fadcc",
            			borderWidth: 2,
-				pointColor : "#00bfff",
-				pointBorderColor : "#00bfff",
-				pointHighlightFill: "#00bfff",
-				pointBackgroundColor: "#00bfff",
+				pointColor : "#7fadcc",
+				pointBorderColor : "#7fadcc",
+				pointHighlightFill: "#7fadcc",
+				pointBackgroundColor: "#7fadcc",
 				pointBorderWidth: 3,
 				pointRadius: 1,
 				pointHoverRadius: 3,
@@ -586,8 +586,8 @@ function displayDiffChart() {
                                 yAxisID: "Sizes",
                                 label: "Size",
                                 type: "line",
-                                backgroundColor:'#c8a90069',
-                                borderColor: '#ffc800',
+                                backgroundColor:'#c9a44c40',
+                                borderColor: '#c9a44c',
                                 borderWidth: 3,
                                 pointBorderWidth: 1,
                                 pointRadius: 1,
@@ -729,8 +729,8 @@ function displayDiffChart() {
 			tooltips: {
 				mode: 'index',
 				backgroundColor: 'rgba(33,37,41,0.95)',
-				titleFontFamily: 'Orbitron',
-				bodyFontFamily: 'Lato',
+				titleFontFamily: 'IBM Plex Sans',
+				bodyFontFamily: 'IBM Plex Sans',
 				displayColors: true,
 				callbacks: {
 					title: function(tooltipItem, data) {

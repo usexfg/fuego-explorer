@@ -95,12 +95,12 @@ var displayChart = function displayChart() {
         display: true,
         text: langData['poolsChartTitle'] || 'Network Hashrate Visualization',
         fontSize: 18,
-        fontColor: '#FFC800'
+        fontColor: '#c9a44c'
       },
       legend: {
         position: 'bottom',
         labels: {
-          fontColor: '#c8c8c8'
+          fontColor: '#c4c6d0'
         },
       },
       layout: {
@@ -113,8 +113,8 @@ var displayChart = function displayChart() {
         enabled: true,
         mode: 'single',
         backgroundColor: 'rgba(33,37,41,0.95)',
-        titleFontFamily: 'Orbitron',
-        bodyFontFamily: 'Lato',
+        titleFontFamily: 'IBM Plex Sans',
+        bodyFontFamily: 'IBM Plex Sans',
         callbacks: {
           title: function (tooltipItem, data) { return data.labels[tooltipItem[0].index]; },
           label: function (tooltipItem, data) {

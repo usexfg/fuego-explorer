@@ -380,8 +380,8 @@
               mode: 'index',
               intersect: false,
               backgroundColor: 'rgba(33,37,41,0.95)',
-              titleFontFamily: 'Orbitron',
-              bodyFontFamily: 'Lato',
+              titleFontFamily: 'IBM Plex Sans',
+              bodyFontFamily: 'IBM Plex Sans',
               callbacks: {
                 label: function (tooltipItem, data) {
                   return '$ ' + Number(tooltipItem.yLabel).toFixed(4);
@@ -455,10 +455,10 @@
         labels: labelData,
         datasets: [{
           data: smooth(diffData, 2),
-          backgroundColor: 'rgba(224,0,255,0.2)',
+          backgroundColor: 'rgba(201,164,76,0.2)',
           fill: true,
           borderWidth: 2,
-          borderColor: '#E000FF'
+          borderColor: '#c9a44c'
         }]
       },
       options: {
@@ -496,8 +496,8 @@
         },
         tooltips: {
           backgroundColor: 'rgba(33,37,41,0.95)',
-          titleFontFamily: 'Orbitron',
-          bodyFontFamily: 'Lato',
+          titleFontFamily: 'IBM Plex Sans',
+          bodyFontFamily: 'IBM Plex Sans',
           callbacks: {
             label: function (tooltipItem) {
               return 'Difficulty: ' + getReadableDifficultyString(tooltipItem.yLabel, 0);
